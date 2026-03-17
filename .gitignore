@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# vitual env
+venv/
+.env
+
+# jupyter notebook
+.jupynb_checkpoints/
+
+# model weights
+*.pt
+*.pth
+*.bin
+*.h5
+
+# dataset
+data/
+*.csv
+*.json
+
+# IDE
+.vscode/
+.idea/
